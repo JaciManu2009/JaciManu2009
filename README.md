@@ -1,16 +1,28 @@
-## Hi there 👋
+# ✨ Olá, sou o Jacinto Emanuel Alves Ribeiro Júnior! ⭐
 
-<!--
-**JaciManu2009/JaciManu2009** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🌟 **Estudante de Desenvolvimento Front-end** | 📍 **São Luís - MA**
 
-Here are some ideas to get you started:
+Tenho **17 anos**, sou apaixonado por tecnologia e atualmente estou aprimorando minhas habilidades como aluno do programa **Trilhas Inova 2026 (3ª edição)** ⭐. 
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Gosto muito de colocar a mão na massa criando projetos solos para praticar o que aprendo, mas também mando muito bem no trabalho em equipe, colaborando e trocando ideias para construir soluções juntos! 🤝✨
+
+---
+
+## 🚀 Tecnologias que estudo
+* ⭐ **HTML5**
+* ⭐ **CSS3**
+* ⭐ **JavaScript**
+
+---
+
+## 💻 Meus Projetos em Destaque
+* 🔥 **Herói em Chamas** — Meu primeiro projeto! Mini jogo 100% em HTML sobre um bombeiro salvando uma pessoa.
+* 🕹️ **Catálogo de Jogos Retrô** — Lista de clássicos (Super Mario, Tetris, Snake) com GIFs e sinopses em HTML e CSS.
+* 🧮 **Calculadora Funcional** — Calculadora feita puramente com HTML e CSS.
+* 📧 **Formulário com Validação de Gmail** — Formulário em HTML, CSS e JS que valida endereços `@gmail.com`.
+
+---
+
+## 📫 Vamos conversar?
+* ⭐ **Gmail:** juniorjacinto1401@gmail.com
+* 💼 **LinkedIn:** [Jacinto Emanuel Alves Ribeiro Júnior](https://www.linkedin.com/in/jacinto-emanuel-alves-ribeiro-j%C3%BAnior-714324443/)
